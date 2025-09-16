@@ -13,6 +13,10 @@
 		4F395F522E795D3A00B55095 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4F395F502E795D3A00B55095 /* Main.storyboard */; };
 		4F395F542E795D3F00B55095 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4F395F532E795D3F00B55095 /* Assets.xcassets */; };
 		4F395F572E795D3F00B55095 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4F395F552E795D3F00B55095 /* LaunchScreen.storyboard */; };
+		4F395F612E79658500B55095 /* ApiManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F395F5F2E79658500B55095 /* ApiManager.swift */; };
+		4F395F622E79658500B55095 /* productManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F395F602E79658500B55095 /* productManager.swift */; };
+		4F395F682E796A8400B55095 /* ProductViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F395F672E796A8400B55095 /* ProductViewModel.swift */; };
+		4F395F6B2E796F5600B55095 /* SDWebImage in Frameworks */ = {isa = PBXBuildFile; productRef = 4F395F6A2E796F5600B55095 /* SDWebImage */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +28,9 @@
 		4F395F532E795D3F00B55095 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		4F395F562E795D3F00B55095 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		4F395F582E795D3F00B55095 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4F395F5F2E79658500B55095 /* ApiManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ApiManager.swift; sourceTree = "<group>"; };
+		4F395F602E79658500B55095 /* productManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = productManager.swift; sourceTree = "<group>"; };
+		4F395F672E796A8400B55095 /* ProductViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProductViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -31,6 +38,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4F395F6B2E796F5600B55095 /* SDWebImage in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -56,15 +64,58 @@
 		4F395F492E795D3A00B55095 /* MVVM-demo */ = {
 			isa = PBXGroup;
 			children = (
-				4F395F4A2E795D3A00B55095 /* AppDelegate.swift */,
-				4F395F4C2E795D3A00B55095 /* SceneDelegate.swift */,
-				4F395F4E2E795D3A00B55095 /* ViewController.swift */,
-				4F395F502E795D3A00B55095 /* Main.storyboard */,
+				4F395F662E796A3B00B55095 /* View Model */,
+				4F395F642E79695F00B55095 /* app */,
+				4F395F632E79689100B55095 /* View */,
+				4F395F5E2E79658500B55095 /* Model */,
 				4F395F532E795D3F00B55095 /* Assets.xcassets */,
 				4F395F552E795D3F00B55095 /* LaunchScreen.storyboard */,
 				4F395F582E795D3F00B55095 /* Info.plist */,
 			);
 			path = "MVVM-demo";
+			sourceTree = "<group>";
+		};
+		4F395F5E2E79658500B55095 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				4F395F5F2E79658500B55095 /* ApiManager.swift */,
+				4F395F602E79658500B55095 /* productManager.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		4F395F632E79689100B55095 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				4F395F502E795D3A00B55095 /* Main.storyboard */,
+				4F395F652E79699D00B55095 /* Controllers */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		4F395F642E79695F00B55095 /* app */ = {
+			isa = PBXGroup;
+			children = (
+				4F395F4A2E795D3A00B55095 /* AppDelegate.swift */,
+				4F395F4C2E795D3A00B55095 /* SceneDelegate.swift */,
+			);
+			path = app;
+			sourceTree = "<group>";
+		};
+		4F395F652E79699D00B55095 /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				4F395F4E2E795D3A00B55095 /* ViewController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		4F395F662E796A3B00B55095 /* View Model */ = {
+			isa = PBXGroup;
+			children = (
+				4F395F672E796A8400B55095 /* ProductViewModel.swift */,
+			);
+			path = "View Model";
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -83,6 +134,9 @@
 			dependencies = (
 			);
 			name = "MVVM-demo";
+			packageProductDependencies = (
+				4F395F6A2E796F5600B55095 /* SDWebImage */,
+			);
 			productName = "MVVM-demo";
 			productReference = 4F395F472E795D3A00B55095 /* MVVM-demo.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +165,9 @@
 				Base,
 			);
 			mainGroup = 4F395F3E2E795D3A00B55095;
+			packageReferences = (
+				4F395F692E796F5600B55095 /* XCRemoteSwiftPackageReference "SDWebImage" */,
+			);
 			productRefGroup = 4F395F482E795D3A00B55095 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -138,6 +195,9 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4F395F622E79658500B55095 /* productManager.swift in Sources */,
+				4F395F612E79658500B55095 /* ApiManager.swift in Sources */,
+				4F395F682E796A8400B55095 /* ProductViewModel.swift in Sources */,
 				4F395F4F2E795D3A00B55095 /* ViewController.swift in Sources */,
 				4F395F4B2E795D3A00B55095 /* AppDelegate.swift in Sources */,
 				4F395F4D2E795D3A00B55095 /* SceneDelegate.swift in Sources */,
@@ -360,6 +420,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		4F395F692E796F5600B55095 /* XCRemoteSwiftPackageReference "SDWebImage" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SDWebImage/SDWebImage";
+			requirement = {
+				kind = exactVersion;
+				version = 5.12.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		4F395F6A2E796F5600B55095 /* SDWebImage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4F395F692E796F5600B55095 /* XCRemoteSwiftPackageReference "SDWebImage" */;
+			productName = SDWebImage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4F395F3F2E795D3A00B55095 /* Project object */;
 }
